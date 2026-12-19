@@ -216,7 +216,7 @@ function showDetail(item) {
   }
   layout.append(copy);
   detail.append(layout);
-  document.title = name + ' · Myrnan - Places in Paint';
+  document.title = name + ' · Mirnan - Places in Paint';
   window.scrollTo(0, 0);
   headline.focus({preventScroll: true});
 }
@@ -231,7 +231,7 @@ function route() {
   const wasDetail = atlas.hidden;
   detail.hidden = true;
   atlas.hidden = false;
-  document.title = 'Myrnan - Places in Paint';
+  document.title = 'Mirnan - Places in Paint';
   if (map && wasDetail) {
     map.invalidateSize({pan: false});
     if (worldMode) map.fitBounds(worldBounds, {padding: [12, 12]});
