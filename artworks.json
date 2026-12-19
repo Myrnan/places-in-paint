@@ -50,13 +50,6 @@
       "originalImage": "/images/riyadh-03-2400.webp",
       "thumbnail": "images/riyadh-03-160.webp",
       "imageSrcset": "images/riyadh-03-960.webp 960w, images/riyadh-03-2400.webp 2400w"
-    },
-    {
-      "id": "rando-pic",
-      "image": "/images/8ee6ceed-e15e-4a13-9424-c3dbaccf8cf5_1232x928.jpg",
-      "country": "Saudi Arabia",
-      "city": "Riyadh",
-      "place": "Kingdom Tower"
     }
   ]
 }
