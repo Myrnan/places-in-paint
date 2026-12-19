@@ -209,7 +209,7 @@ function showDetail(item) {
     const facts = element('dl');
     facts.append(element('dt', 'Location'), element('dd', locationText(item)),
       element('dt', 'Date painted'), element('dd', displayDate(item.datePainted)));
-    copy.append(facts, element('p', item.description || 'Personal memory pending'));
+    copy.append(facts);
     if (item.notes) copy.append(element('p', item.notes));
     if (item.sample) copy.append(element('p', 'Sample map location. The artwork and its details await confirmation.', 'sample-note'));
     layout.append(figure);
