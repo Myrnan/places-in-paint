@@ -5,8 +5,7 @@
       "title": "A Familiar Journey - The Long Way Back Home",
       "image": "/images/riyadh-01-2400.webp",
       "imageAlt": "Two figures walk beside loaded camels against a Naples yellow hue background.",
-      "description": "Somewhere in the Empty Quarter, a man crosses the desert alongside his daughter. A simple scene that could have happened yesterday, or generations ago. Although in this painting the landscape may seem endless, the scene itself is familiar.",
-      "datePainted": "November, 2026",
+      "datePainted": "2026",
       "country": "Saudi Arabia",
       "place": "Empty Quarter (Rubʿ al Khali)",
       "latitude": "22.65",
@@ -21,8 +20,7 @@
       "title": "Old Streets, Familiar Scenes",
       "image": "/images/riyadh-02-2400.webp",
       "imageAlt": "A figure carries a child through an ochre passage lit by hanging lamps.",
-      "description": "As the sun sets, Al Dahu begins to fill with people. In a city that has changed so much over the years, a place like Al Dahu offers something familiar. The narrow streets, architecture, and the way people gather and move brings a little of old, in the center of new; a scene like a father carrying his kid brings familiarity we long to in the chaos of it all.",
-      "datePainted": "February, 2026",
+      "datePainted": "2026",
       "country": "Saudi Arabia",
       "city": "Riyadh",
       "neighborhood": "Al Dahu",
@@ -39,8 +37,7 @@
       "title": "Coffee Culture, Riyadh at 10:47 PM",
       "image": "/images/riyadh-03-2400.webp",
       "imageAlt": "A gathering around a coffee counter, painted in shades of blue.",
-      "description": "In Riyadh, coffee shops have become more than just places to grab a drink. Somewhere along the way, the coffee became the least important part of going to one.",
-      "datePainted": "September, 2025",
+      "datePainted": "2025",
       "country": "Saudi Arabia",
       "city": "Riyadh",
       "neighborhood": "Al Olaya",
@@ -50,6 +47,32 @@
       "originalImage": "/images/riyadh-03-2400.webp",
       "thumbnail": "images/riyadh-03-160.webp",
       "imageSrcset": "images/riyadh-03-960.webp 960w, images/riyadh-03-2400.webp 2400w"
+    },
+    {
+      "id": "paris-01",
+      "title": "A Moment to Herself",
+      "image": "/images/myrnan-paris-bench.jpg",
+      "imageAlt": "A woman seated on a bench looking at her phone.",
+      "datePainted": "2025",
+      "country": "France",
+      "city": "Paris",
+      "neighborhood": "5th arrondissement",
+      "place": "Nuance Café",
+      "latitude": "48.845041",
+      "longitude": "2.354904"
+    },
+    {
+      "id": "riyadh-04",
+      "title": "Across the Table",
+      "image": "/images/myrnan-lpm-riyadh.jpg",
+      "imageAlt": "A diner slicing a tomato beside a lemon on a white plate.",
+      "datePainted": "2026",
+      "country": "Saudi Arabia",
+      "city": "Riyadh",
+      "neighborhood": "Al Olaya",
+      "place": "LPM Riyadh",
+      "latitude": "24.6907541",
+      "longitude": "46.6841285"
     }
   ]
 }
