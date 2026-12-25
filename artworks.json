@@ -73,6 +73,18 @@
       "place": "LPM Riyadh",
       "latitude": "24.6907541",
       "longitude": "46.6841285"
+    },
+    {
+      "id": "diriyah-01",
+      "title": "Al-Ardah (العرضة)",
+      "image": "/images/myrnan-al-ardah.jpeg",
+      "imageAlt": "A dancer performing the Saudi Ardah, raising a blue sword against a vivid red background.",
+      "description": "Oil on canvas. A study of the strength and movement of the Saudi Ardah.",
+      "datePainted": "2026",
+      "country": "Saudi Arabia",
+      "city": "Diriyah",
+      "latitude": "24.7483",
+      "longitude": "46.5718"
     }
   ]
 }
