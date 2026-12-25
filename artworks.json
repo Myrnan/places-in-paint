@@ -79,12 +79,13 @@
       "title": "Al-Ardah (العرضة)",
       "image": "/images/myrnan-al-ardah.jpeg",
       "imageAlt": "A dancer performing the Saudi Ardah, raising a blue sword against a vivid red background.",
-      "description": "Oil on canvas. A study of the strength and movement of the Saudi Ardah.",
+      "description": "Oil on canvas.",
       "datePainted": "2026",
       "country": "Saudi Arabia",
       "city": "Diriyah",
       "latitude": "24.7483",
-      "longitude": "46.5718"
+      "longitude": "46.5718",
+      "notes": "Oil on canvas."
     }
   ]
 }
