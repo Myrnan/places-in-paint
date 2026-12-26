@@ -86,6 +86,20 @@
       "latitude": "24.7483",
       "longitude": "46.5718",
       "notes": "Oil on canvas."
+    },
+    {
+      "id": "shaqra-01",
+      "title": "The Nosy Camel (ناقة ملقوفة)",
+      "image": "/images/myrnan-naqah-malgoofah.jpeg",
+      "imageAlt": "An inquisitive camel painted in shades of Prussian blue against a vivid red background.",
+      "description": "Oil on canvas, 50 × 50 cm.",
+      "datePainted": "2026",
+      "country": "Saudi Arabia",
+      "city": "Shaqra",
+      "place": "Outskirts",
+      "latitude": "25.28",
+      "longitude": "45.22",
+      "notes": "Oil on canvas, 50 × 50 cm. Map location is approximate."
     }
   ]
 }
